@@ -9,7 +9,7 @@ hide_description: true
 
 {:.lead}
 
-I am a computational chemist with a research backround in astrochemistry, a highly interdisciplinary field that lies at the intersection of chemistry, astronomy, and astrophysics. I use chemical physics simulations, data science, and machine learning to investigate how chemistry happens under extreme conditions such as the low-temperature interstellar medium.
+I am a computational chemist with a research backround in astrochemistry, a highly interdisciplinary field that lies at the intersection of chemistry, astronomy, and astrophysics. I use chemical physics simulations, quantum chemistry, data science, and machine learning to investigate how chemistry happens under extreme conditions such as the low-temperature interstellar medium.
 
 {:.lead}
 
